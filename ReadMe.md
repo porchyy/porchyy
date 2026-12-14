@@ -1,7 +1,7 @@
 ![ภาพ](HLPOX1saIAAUkNF.jpg)
 
 # 💫 About Me:
-hi i am porchy <br>i love bnk48 andd cgm488!!!! andd Kami-oshi namphet cgm48!!!
+hi i am porchy <br>i love bnk48 andd cgm488!!!! andd Kami-oshi namphet cgm48 But for now, I’m going to stray a bit and check out Punpon first
 
 
 ## 🌐 Socials:
