@@ -1,4 +1,4 @@
-![ภาพ](HLPOX1saIAAUkNF.jpg)
+![ภาพ](954543288_17897988618684915_301708667940511991_n.jpg)
 
 # 💫 About Me:
 hi i am porchy <br>i love bnk48 andd cgm488!!!! andd Kami-oshi namphet cgm48!!!
